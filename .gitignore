@@ -1,0 +1,19 @@
+node_modules/
+data/users.json
+data/avatars/
+data/floorplans/
+.env.deploy
+.deploy.log
+*.tmp
+.DS_Store
+chat_*.md
+
+# 不提交未加密源文件与本地构建工具（避免加密页面失去意义）
+smart-home.src.html
+scripts/
+.vault-test/
+dist/
+.env
+.env.*
+data/
+*.log
